@@ -1,0 +1,6 @@
+venv/
+results/
+log.html
+report.html
+output.xml
+.pytest_cache/
