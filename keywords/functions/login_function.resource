@@ -10,9 +10,9 @@ Open Browser To Login Page
     Open Browser    ${URL}    ${BROWSER}    options=${options}
     Maximize Browser Window
     Wait Until Page Contains Element    id:login-button    timeout=5s
-
+    
 Close Browser Session
-    Sleep    10s
+    Sleep    5s
     Close Browser
 
 Enter Username
